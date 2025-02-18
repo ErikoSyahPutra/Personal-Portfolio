@@ -7,55 +7,41 @@ import { motion, useInView } from "framer-motion";
 const projectsData = [
   {
     id: 1,
-    title: "React Portfolio Website",
-    description: "Project 1 description",
-    image: "/images/projects/1.png",
-    tag: ["All", "Web"],
+    title: "TechZone",
+    description:
+      "Website E-Commerce elektronik dengan dilengkapi fitur auction yang memungkinkan pengguna menjual dan membeli barang-barang bekas melalui sistem lelang online, menawarkan solusi efisien untuk memperpanjang umur produk elektronik dengan harga terjangkau.",
+    image: "/images/projects/techzone.png",
+    tag: ["All", "UI/UX", "Web"],
     gitUrl: "/",
     previewUrl: "/",
   },
   {
     id: 2,
-    title: "Potography Portfolio Website",
-    description: "Project 2 description",
-    image: "/images/projects/2.png",
-    tag: ["All", "Web"],
+    title: "Redesign - FundEx",
+    description:
+      "FundEx, platform securities crowdfunding untuk pendanaan dan investasi bisnis serta proyek potensial di indonesia",
+    image: "/images/projects/fundex.png",
+    tag: ["All", "UI/UX", "Web"],
     gitUrl: "/",
     previewUrl: "/",
   },
   {
     id: 3,
-    title: "E-commerce Application",
-    description: "Project 3 description",
-    image: "/images/projects/3.png",
-    tag: ["All", "Web"],
+    title: "Travelin",
+    description:
+      "Travelin adalah aplikasi yang menawarkan rekomendasi wisata dan kuliner terbaik berdasarkan preferensi pengguna, membantu perjalanan lebih mudah dan menyenangkan.",
+    image: "/images/projects/travelin.png",
+    tag: ["All", "UI/UX", "Mobile"],
     gitUrl: "/",
     previewUrl: "/",
   },
   {
     id: 4,
-    title: "Food Ordering Application",
-    description: "Project 4 description",
-    image: "/images/projects/4.png",
-    tag: ["All", "Mobile"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  {
-    id: 5,
-    title: "React Firebase Template",
-    description: "Authentication and CRUD operations",
-    image: "/images/projects/5.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
-  },
-  {
-    id: 6,
-    title: "Full-stack Roadmap",
-    description: "Project 5 description",
-    image: "/images/projects/6.png",
-    tag: ["All", "Web"],
+    title: "Lapor Infrastruktur",
+    description:
+      "Aplikasi lapor infrastruktur adalah sebuah platform digital yang memungkinkan pengguna melaporkan dan memberikan informasi tentang kondisi infrastruktur publik seperti jalan berlubang, lampu penerangan jalan yang rusak, atau fasilitas umum lainnya yang memerlukan perbaikan atau pemeliharaan.",
+    image: "/images/projects/laporinfrastruktur.png",
+    tag: ["All", "UI/UX", "Mobile"],
     gitUrl: "/",
     previewUrl: "/",
   },
@@ -94,6 +80,11 @@ const ProjectsSection = () => {
           onClick={handleTagChange}
           name="Web"
           isSelected={tag === "Web"}
+        />
+        <ProjectTag
+          onClick={handleTagChange}
+          name="UI/UX"
+          isSelected={tag === "UI/UX"}
         />
         <ProjectTag
           onClick={handleTagChange}
